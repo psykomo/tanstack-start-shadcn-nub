@@ -21,6 +21,11 @@ git checkout -b main origin/main   # or: git switch main
 This README describes the blank version; the `main` branch's home page doubles
 as a living example of every installed component.
 
+## Using in a monorepo
+
+This template drops cleanly into an existing pnpm workspace (as `apps/web`).
+See the verified guide: [docs/monorepo.md](docs/monorepo.md).
+
 One command installs everything; no `npm`, no `nvm`, no lockfile migration:
 
 ```sh
