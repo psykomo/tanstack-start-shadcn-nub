@@ -9,6 +9,19 @@ and Node version manager.
 | Branch | What you get | Best for |
 |---|---|---|
 | **`blank`** (default) | Minimal starter home page — all shadcn components installed but unused | Actually building an app right away |
+| **`main`** (this branch) | The full component showcase demo (buttons, cards, tabs, dropdown, dialog) | Learning the stack, seeing every component in action |
+
+GitHub templates copy the **default branch** — new repos start with `blank`.
+Want the showcase instead? `git checkout main` after cloning.
+
+This README describes the showcase; the home page doubles as a living example
+of every installed component. See the `blank` branch for the stripped starter.
+
+## Which branch do you want?
+
+| Branch | What you get | Best for |
+|---|---|---|
+| **`blank`** (default) | Minimal starter home page — all shadcn components installed but unused | Actually building an app right away |
 | **`main`** | The full component showcase demo (buttons, cards, tabs, dropdown, dialog) | Learning the stack, seeing every component in action |
 
 GitHub templates copy the **default branch** — new repos start with `blank`.
