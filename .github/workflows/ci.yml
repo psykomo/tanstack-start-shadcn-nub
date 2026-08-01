@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Drop-in replacement for actions/setup-node — installs nub, provisions
+      # the Node pinned in .node-version, and caches nub's store across runs.
+      - uses: nubjs/setup-nub@v0
+
+      - name: Install dependencies
+        run: nub install
+
+      - name: Typecheck
+        run: nub run typecheck
+
+      - name: Lint & format check
+        run: nub run check
+
+      - name: Build
+        run: nub run build
