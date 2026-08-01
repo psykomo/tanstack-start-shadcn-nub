@@ -4,6 +4,19 @@ A ready-to-run **TanStack Start** full-stack React template with **shadcn/ui** (
 components and the **Nub** developer toolkit as the package manager, script runner,
 and Node version manager.
 
+## Which branch do you want?
+
+| Branch | What you get | Best for |
+|---|---|---|
+| **`blank`** (default) | Minimal starter home page — all shadcn components installed but unused | Actually building an app right away |
+| **`main`** (this branch) | The full component showcase demo (buttons, cards, tabs, dropdown, dialog) | Learning the stack, seeing every component in action |
+
+GitHub templates copy the **default branch** — new repos start with `blank`.
+Want the showcase instead? `git checkout main` after cloning.
+
+This README describes the showcase; the home page doubles as a living example
+of every installed component. See the `blank` branch for the stripped starter.
+
 One command installs everything; no `npm`, no `nvm`, no lockfile migration:
 
 ```sh
