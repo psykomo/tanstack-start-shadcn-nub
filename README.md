@@ -17,6 +17,11 @@ Want the showcase instead? `git checkout main` after cloning.
 This README describes the showcase; the home page doubles as a living example
 of every installed component. See the `blank` branch for the stripped starter.
 
+## Using in a monorepo
+
+This template drops cleanly into an existing pnpm workspace (as `apps/web`).
+See the verified guide: [docs/monorepo.md](docs/monorepo.md).
+
 One command installs everything; no `npm`, no `nvm`, no lockfile migration:
 
 ```sh
