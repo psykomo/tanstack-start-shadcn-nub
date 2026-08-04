@@ -54,6 +54,7 @@ nub install        # install dependencies (creates nub.lock in pnpm v9 format)
 nub run dev        # dev server on :3000 (vite, HMR)
 nub run typecheck  # tsc --noEmit
 nub run build      # production build to dist/
+nub run start      # production SSR server on :3000 (srvx)
 nub run check      # biome lint + format check
 ```
 
@@ -64,7 +65,12 @@ nub run check      # biome lint + format check
 - **shadcn/ui components** (already installed, fully typed):
   `button`, `card`, `badge`, `input`, `label`, `avatar`, `tabs`,
   `dropdown-menu`, `dialog`, `separator` — plus `cn()` in `src/lib/utils.ts`
-- **Home page** (`src/routes/index.tsx`) demonstrating every component
+- **Home page** (`src/routes/index.tsx`) — minimal starter; the `main` branch
+  has a full component showcase
+- **Production server** — `nub run start` serves the built app with SSR via
+  [srvx](https://srvx.h3.dev) (`devDependency`)
+- **Exact-pinned TanStack versions** — deterministic installs from `nub.lock`;
+  use `nub update` to bump (nub's 24h release-age gate applies to fresh versions)
 - **`.node-version`** pin — Nub provisions the exact Node from nodejs.org
   (SHA-256 verified, cached in `~/.cache/nub/node`) when it isn't installed
 - **CI** (`.github/workflows/ci.yml`) — `nubjs/setup-nub` replaces
