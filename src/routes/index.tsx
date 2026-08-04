@@ -22,8 +22,10 @@ function App() {
         <code className="rounded bg-muted px-1.5 py-0.5 text-sm">nub dlx -p shadcn shadcn add</code>.
       </p>
       <div className="mt-8 flex gap-3">
-        <Button render={<Link to="/about" />}>Get started</Button>
-        <Button variant="outline" render={<Link to="/about" />}>
+        <Button render={<Link to="/about" />} nativeButton={false}>
+          Get started
+        </Button>
+        <Button variant="outline" render={<Link to="/about" />} nativeButton={false}>
           Learn more
         </Button>
       </div>
